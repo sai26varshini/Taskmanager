@@ -34,3 +34,39 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+# 📝 Task Management Web Application
+
+A clean and elegant **Task Management Web App** built using **Next.js, HTML, CSS, and JavaScript**, implementing **full CRUD operations** with persistent storage using `localStorage`.
+
+---
+
+## 🚀 Features
+
+- ➕ **Create** tasks
+- 👀 **Read** all tasks
+- ✏️ **Update** (edit) tasks
+- 🗑️ **Delete** tasks
+- 💾 Persistent data using **localStorage**
+- 🎨 Elegant and modern UI
+- 📱 Responsive and user-friendly design
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:**  
+  - HTML  
+  - CSS (Custom, no UI libraries)  
+  - JavaScript  
+
+- **Framework:**  
+  - Next.js (App Router)
+
+- **Storage:**  
+  - Browser `localStorage`
+
+---
+
+## 📂 Project Structure
+
